@@ -1,0 +1,78 @@
+# --------------------------------------
+# Python cache / bytecode
+# --------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+
+# --------------------------------------
+# Virtual environments
+# --------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# --------------------------------------
+# OS / Editor files
+# --------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# VSCode
+.vscode/
+.idea/
+
+# --------------------------------------
+# Logs
+# --------------------------------------
+*.log
+logs/
+
+# --------------------------------------
+# Model + tokenizer outputs
+# --------------------------------------
+out/
+out_*/
+*/out/
+*.bin
+*.pt
+*.pth
+
+# HuggingFace caches
+.huggingface/
+.cache/
+transformers_cache/
+**/config.json
+**/pytorch_model.bin
+**/tokenizer.json
+**/tokenizer_config.json
+
+# --------------------------------------
+# Synthetic data / generated files
+# --------------------------------------
+train_stress_aug.jsonl
+dev_synthetic.jsonl
+synthetic_*.jsonl
+
+# --------------------------------------
+# Checkpoints (if using Trainer)
+# --------------------------------------
+checkpoint-*/
+tf_events_*
+runs/
+
+# --------------------------------------
+# Jupyter checkpoints
+# --------------------------------------
+.ipynb_checkpoints/
+
+# --------------------------------------
+# PyTorch Lightning / misc
+# --------------------------------------
+lightning_logs/
